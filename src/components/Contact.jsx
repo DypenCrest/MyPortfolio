@@ -47,7 +47,10 @@ const Contact = () => {
         </div>
         <Fade>
           <div className="flex justify-center items-center gap-1 pb-12">
-            <span>&copy; 2024 Made with &hearts; by </span>
+            <span>
+              &copy; 2026 Made with{" "}
+              <span style={{ color: "red" }}>&hearts;</span> by
+            </span>
             <span
               className="underline hover:text-orange-400 cursor-pointer"
               onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}

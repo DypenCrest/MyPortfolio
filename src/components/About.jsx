@@ -11,7 +11,7 @@ const About = () => {
             {aboutData.title}
           </h2>
           <div className="aboutme flex flex-col items-start justify-evenly w-full sm:w-[50%] py-4 text-center">
-            <p className="opacity-70 break-words whitespace-normal">
+            <p className="opacity-70 break-words whitespace-normal border">
               {aboutData.desc1}
               <br />
               <br />
@@ -27,7 +27,7 @@ const About = () => {
     );
   };
   return (
-    <div className="about sm:h-dvh">
+    <div className="about ">
       <div className="line-divider flex justify-center items-center gap-4 mx-auto h-[50px] w-[85%] py-12">
         <div className="dot rounded-full w-2 h-2 bg-orange-500"></div>
         <div className="dot rounded-full w-2 h-2 bg-orange-500"></div>
@@ -37,31 +37,24 @@ const About = () => {
         <SmallAbout />
       </div>
       <div className="hidden sm:block">
-        <div className="about-content flex flex-col sm:flex-row items-center justify-between pt-12 px-5 ">
+        <div className="about-content flex flex-col sm:flex-row items-center justify-between pt-12 px-5">
           <div className="aboutme flex flex-col items-start  w-full sm:w-[50%] ">
             <h2 className="text-4xl md:text-5xl text-orange-500 mb-[40px] ">
               {aboutData.title}
             </h2>
-            <p className="opacity-70 break-words whitespace-normal">
-              <Fade cascade damping={0.013}>
-                {aboutData.desc1}
-              </Fade>
-              <br />
-              <br />
-              <Fade cascade damping={0.013}>
-                {aboutData.desc2}
-              </Fade>
-              <br />
-              <br />
-              <Fade cascade damping={0.013}>
-                {aboutData.desc3}
-              </Fade>
-              <Fade cascade damping={0.013}>
-                {aboutData.desc4}
-              </Fade>
+            <p className="opacity-70  whitespace-normal  lg:w-full ">
+              {aboutData.desc1}
+            </p>
+            <br />
+            <p className="opacity-70  whitespace-normal  lg:w-full ">
+              {aboutData.desc2}
+            </p>
+            <br />
+            <p className="opacity-70  whitespace-normal  lg:w-full ">
+              {aboutData.desc3}
             </p>
           </div>
-          <div className="about-img w-[300px] md:w-[380px]">
+          <div className="about-img w-[300px] md:w-[380px] h-auto">
             <Slide duration={1500}>
               <img src={aboutData.img} alt={aboutData.title} />
             </Slide>

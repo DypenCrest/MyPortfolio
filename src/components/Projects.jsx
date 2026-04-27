@@ -22,37 +22,44 @@ const Projects = () => {
             </span>
           </div>
 
-          <div className="flex flex-col sm:flex-row gap-12 md:gap-4 w-full flex-wrap">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {projects.slice(0, 3).map((project, index) => (
-              <Zoom>
-                <div className="flex justify-center items-center w-full md:w-[380px] h-full md:h-[500px] md:border-4 rounded-xl border-orange-400 duration-300 py-2 md:px-4">
-                  <div className="flex flex-col justify-center items-center">
-                    <div className="flex items-center justify-center w-full h-[250px] md:w-[300px] bg-black ">
+              <Zoom key={project.title + index}>
+                <div
+                  className="group bg-[#0c0c0c] rounded-2xl border border-red-500/20 
+hover:border-red-500/60 transition-all duration-300 
+hover:shadow-[0_0_40px_rgba(255,115,0,0.2)] overflow-clip"
+                >
+                  <div className="flex flex-col justify-center items-center w-full ">
+                    <div className="overflow-hidden rounded-xl mb-4">
                       <img
-                        className="max-h-full md:max-w-[300px]"
                         src={project.img}
-                        alt="Project Preview"
+                        className="w-full h-48 object-cover 
+    group-hover:scale-105 transition-transform duration-300"
                       />
                     </div>
-                    <div className="break-all whitespace-normal">
-                      <h1 className="text-center text-zinc-200 text-2xl">
-                        {project.title}
-                      </h1>
-                      <p className="h-[120px] text-xs sm:text-sm text-center overflow-auto text-zinc-400">
-                        {project.desc}
-                      </p>
-                    </div>
-                    <div className="flex flex-col md:flex-row md:justify-between gap-2 w-full">
-                      <a href={project.git} target="_blank">
-                        <button className="border-[3px] hover:bg-white hover:border-white hover:text-[#202020] border-orange-400 text-zinc-200 rounded-2xl py-2 text-sm w-full lg:w-32 ">
-                          Github
-                        </button>
-                      </a>
-                      <a href={project.demo} target="_blank">
-                        <button className="border-[3px] hover:bg-white hover:border-white hover:text-[#202020] border-orange-400 text-zinc-200 rounded-2xl py-2 text-sm w-full lg:w-32 ">
-                          Preview
-                        </button>
-                      </a>
+                    <div className="bg-[#211d1d] w-full p-2">
+                      {" "}
+                      <div className="break-all whitespace-normal">
+                        <h2 className="text-xl font-semibold text-white mb-2">
+                          {project.title}
+                        </h2>
+                        <p className="h-[120px] text-xs sm:text-sm  overflow-auto text-zinc-400">
+                          {project.desc}
+                        </p>
+                      </div>
+                      <div className="flex flex-col md:flex-row md:justify-between gap-2 w-full">
+                        <a href={project.git} target="_blank">
+                          <button className="border-[3px] hover:bg-white hover:border-white hover:text-[#202020] border-orange-400 text-zinc-200 rounded-2xl py-2 text-sm w-full lg:w-32 ">
+                            Github
+                          </button>
+                        </a>
+                        <a href={project.demo} target="_blank">
+                          <button className=" bg-orange-500  hover:bg-transparent border-[3px] border-orange-500  text-zinc-200 rounded-2xl py-2 text-sm w-full lg:w-32 ">
+                            Preview
+                          </button>
+                        </a>
+                      </div>
                     </div>
                   </div>
                 </div>

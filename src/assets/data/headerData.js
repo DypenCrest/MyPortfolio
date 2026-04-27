@@ -1,11 +1,11 @@
 import resume from "../pdf/resume.pdf";
-import dipenImg from "../images/hero/dipen.jpg";
+import dipenImg from "../images/hero/RedSuit.png";
 
 export const headerData = {
   name: "Dipen Shrestha",
-  title: "Frontend Developer",
+  title: "UI/UX Designer | Frontend Developer",
   description:
-    "There wasn't a sound in the forest, but it wasn't the silence that concerned him. It was the mist. The thick, rolling fog that shouldn't be here, but it was. He knew what it meant and he was ready.",
+    "Designing modern, user-focused digital experiences with clean interfaces and smooth interactions.",
   image: dipenImg,
   resumePdf: resume,
 };

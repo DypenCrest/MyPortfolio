@@ -40,7 +40,7 @@ const Sidebar = ({ open, handleClose }) => {
             </div>
           </div>
 
-          <ul className="flex flex-col gap-4 px-5 text-center md:text-start">
+          <ul className="flex flex-col gap-4 px-5  md:text-start">
             <li
               onClick={() => {
                 location.pathname === "/"
