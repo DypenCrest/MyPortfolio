@@ -33,6 +33,7 @@ export const experienceData = [
   },
   {
     id: 3,
+    id: 3,
     company: "Kalash Services",
     jobtitle: "Websurfer ITSR",
     desc: "Monitor Down links, Connect with clients and troubleshoot any problems using different tools like nagios,podnms, zabbix, etc. Collaborate with Senior team and all the other departments to troubleshoot. Manage Data of connected client's link in database.",
