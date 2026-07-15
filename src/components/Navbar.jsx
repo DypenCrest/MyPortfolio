@@ -32,11 +32,11 @@ const Navbar = () => {
   return (
     <div>
       <div
-        className={`fixed z-50 w-full lg:flex py-4 justify-between items-center transition-all duration-300
+        className={`fixed z-50 w-full lg:flex py-4 justify-between  px-12 items-center transition-all duration-300
     ${scrolled ? "bg-[#5a0000]/10 backdrop-blur-sm shadow-lg" : "bg-transparent"}
   `}
       >
-        <div className="flex justify-between items-center  px-5 sm:px-12  ">
+        <div className="flex justify-between items-center    ">
           <Fade delay={300} duration={200}>
             <h1
               className="head-name px-2 py-1 shadow-[0px_0px_5px_2px_#f6ad55] hover:shadow-[0px_0px_30px_10px_#f6ad55] duration-300 rounded-md hover:cursor-pointer text-orange-300 hover:text-orange-100 "

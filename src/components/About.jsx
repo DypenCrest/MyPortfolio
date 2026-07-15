@@ -11,7 +11,7 @@ const About = () => {
             {aboutData.title}
           </h2>
           <div className="aboutme flex flex-col items-start justify-evenly w-full sm:w-[50%] py-4 text-center">
-            <p className="opacity-70 break-words whitespace-normal border">
+            <p className="opacity-70 break-words whitespace-normal">
               {aboutData.desc1}
               <br />
               <br />

@@ -7,11 +7,11 @@ import bootstrapLogo from "../images/Skills/Bootstrap_logo.png";
 import figmaLogo from "../images/Skills/figma.png";
 
 export const skillData = [
-  { logo: htmlLogo },
-  { logo: tailwindLogo },
-  { logo: jsLogo },
-  { logo: reactLogo },
-  { logo: pythonLogo },
-  { logo: bootstrapLogo },
-  { logo: figmaLogo },
+  { name: "HTML", logo: htmlLogo },
+  { name: "Tailwind", logo: tailwindLogo },
+  { name: "JavaScript", logo: jsLogo },
+  { name: "React", logo: reactLogo },
+  { name: "Python", logo: pythonLogo },
+  { name: "Bootstrap", logo: bootstrapLogo },
+  { name: "Figma", logo: figmaLogo },
 ];

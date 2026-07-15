@@ -5,76 +5,80 @@ import { socialData } from "../assets/data/socialData";
 
 const Hero = () => {
   return (
-    <div className="hero h-dvh bg-[radial-gradient(circle_at_30%_30%,#860114,#0A0000)]">
+    <section className="min-h-dvh bg-[radial-gradient(circle_at_30%_30%,#860114,#0A0000)]">
       <Grid2
         container
-        direction={{ md: "row", sm: "column", xs: "column" }}
-        className="hero-container h-full relative overflow-clip"
+        spacing={4}
+        alignItems="center"
+        className="max-w-7xl mx-auto min-h-dvh px-6 lg:px-16 "
       >
-        <Grid2
-          size={{ md: 4.3, sm: 5, xs: 12 }}
-          className="hero-left flex items-end  h-[37%] z-20 sm:h-full"
-        >
-          <Slide delay={900}>
-            <div className="hcl-content flex gap-4 invisible md:visible md:my-12 md:mx-5 lg:m-12 w-full items-center justify-start ">
-              {socialData?.map((social, index) => (
-                <a
-                  key={index}
-                  href={social.url}
-                  className="hero-social hover:scale-125 duration-300"
-                >
-                  {social.icon}
-                </a>
-              ))}
-            </div>
-          </Slide>
+        {/* Image */}
+        <Grid2 size={{ xs: 12, md: 6 }}>
+          <div className="flex justify-center">
+            <img
+              src={headerData.image}
+              alt={headerData.name}
+              className="w-[260px] sm:w-[340px] md:w-[420px] lg:w-[520px] object-contain"
+            />
+          </div>
         </Grid2>
-        <img
-          className="hero-img z-10 lg:w-[500px] md:w-[350px] w-[250px]  absolute left-[17%] top-[22%] md:left-[8%] md:top-[30%]  lg:left-[18%] lg:-top-16"
-          src={headerData.image}
-          alt="Dipen Shrestha"
-        />
-        <Grid2
-          size={{ md: 7.7, sm: 7, xs: 12 }}
-          className="hero-right h-[63%] sm:h-full pt-32 sm:pt-0"
-        >
-          <div className="flex flex-col justify-center items-center sm:items-end h-full">
-            <div className="flex flex-col gap-4 items-center sm:items-start sm:mr-16 lg:mr-28 w-[86%] md:w-[60%] lg:w-[45%] break-words">
-              <div className="about-header text-center sm:text-left z-20">
-                <h6 className="opacity-80 text-sm">{headerData.title}</h6>
-                <h1 className="text-3xl md:text-4xl font-semibold">
-                  {headerData.name}
-                </h1>
-              </div>
-              <p className="about-desc text-center md:text-start text-sm lg:text-base opacity-80">
-                {headerData.description}
-              </p>
-              <div className="flex flex-col w-full lg:flex-row gap-8">
-                <Zoom delay={500} duration={500}>
-                  <a href={headerData?.resumePdf}>
-                    <button className="border-[3px] hover:bg-white hover:border-white hover:text-[#202020] border-orange-500 text-orange-500 rounded-2xl py-2 text-sm w-full lg:w-32 ">
-                      Download CV
-                    </button>
-                  </a>
-                </Zoom>
-                <Zoom delay={800} duration={500}>
-                  <button
-                    onClick={() =>
-                      document
-                        .getElementById("foot")
-                        .scrollIntoView({ behavior: "smooth" })
-                    }
-                    className="border-[3px] border-orange-500 hover:bg-[#202020] hover:text-white text-[#202020] bg-orange-500 rounded-2xl py-2 text-sm w-full lg:w-32"
-                  >
-                    Contact
-                  </button>
-                </Zoom>
-              </div>
+
+        {/* Content */}
+        <Grid2 size={{ xs: 12, md: 6 }}>
+          <div className="flex flex-col gap-5 text-center md:text-left">
+            <div>
+              <h6 className="text-gray-300 text-sm">{headerData.title}</h6>
+
+              <h1 className="text-4xl lg:text-6xl font-bold text-white">
+                {headerData.name}
+              </h1>
             </div>
+
+            <p className="text-gray-300 leading-8 max-w-xl">
+              {headerData.description}
+            </p>
+
+            <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+              <Zoom>
+                <a href={headerData.resumePdf}>
+                  <button className="border-2 border-orange-500 text-orange-500 hover:bg-white hover:text-black px-8 py-3 rounded-xl">
+                    Download CV
+                  </button>
+                </a>
+              </Zoom>
+
+              <Zoom>
+                <button
+                  onClick={() =>
+                    document
+                      .getElementById("foot")
+                      ?.scrollIntoView({ behavior: "smooth" })
+                  }
+                  className="bg-orange-500 text-black hover:bg-orange-600 px-8 py-3 rounded-xl"
+                >
+                  Contact
+                </button>
+              </Zoom>
+            </div>
+
+            {/* Social */}
+            <Slide>
+              <div className="flex gap-5 justify-center md:justify-start mt-6">
+                {socialData.map((social, index) => (
+                  <a
+                    key={index}
+                    href={social.url}
+                    className="text-3xl hover:scale-125 duration-300"
+                  >
+                    {social.icon}
+                  </a>
+                ))}
+              </div>
+            </Slide>
           </div>
         </Grid2>
       </Grid2>
-    </div>
+    </section>
   );
 };
 
