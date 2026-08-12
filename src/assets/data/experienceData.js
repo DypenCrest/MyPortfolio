@@ -5,7 +5,7 @@ export const experienceData = [
     jobtitle: "UI/UX Designer",
     desc: "Team up with other designers to research, create userflow diagrams, wireframes, prototype and beautiful design.",
     startYear: "2026 Feb ",
-    endYear: "Present",
+    endYear: "2026 June",
   },
   {
     id: 1,
