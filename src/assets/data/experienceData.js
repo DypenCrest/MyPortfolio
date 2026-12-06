@@ -12,7 +12,7 @@ export const experienceData = [
     company: "Green Automobiles",
     jobtitle: "Sales Officer",
     desc: "Responsible for client handling, sales support, and maintaining strong customer relationships to drive business growth.",
-    startYear: "2025 Jun ",
+    startYear: "2025 June ",
     endYear: "2025 Nov",
   },
   {
@@ -21,7 +21,7 @@ export const experienceData = [
     jobtitle: "Frontend Intern",
     desc: "Team up with vrit technologies team to Learn and build beautiful responsive web applications using react with tailwind. Converted Figma designs to live websites. ",
     startYear: "2024 nov",
-    endYear: "2025 march",
+    endYear: "2025 april",
   },
   {
     id: 2,

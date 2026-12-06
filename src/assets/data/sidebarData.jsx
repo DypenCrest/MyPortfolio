@@ -5,6 +5,13 @@ export const sidebarItems = [
       document.getElementById("aboutMe").scrollIntoView({ behavior: "smooth" }),
   },
   {
+    title: "Academics",
+    section: () =>
+      document
+        .getElementById("academics")
+        .scrollIntoView({ behavior: "smooth" }),
+  },
+  {
     title: "Projects",
     section: () =>
       document

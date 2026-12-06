@@ -70,13 +70,13 @@ const Navbar = () => {
             {sidebarItems.map((item, index) => (
               <li
                 key={index}
-                className={`${
-                  location.pathname !== "/"
-                    ? "cursor-not-allowed text-zinc-500 font-semibold"
-                    : "hover:text-orange-500 duration-30 cursor-pointer font-semibold"
-                }`}
+                className="hover:text-orange-500 duration-30 cursor-pointer font-semibold"
                 onClick={() => {
-                  item.section();
+                  item?.title === "Projects"
+                    ? navigate("/projects")
+                    : location.pathname === "/"
+                      ? item?.section()
+                      : navigate("/");
                   handleClose();
                 }}
               >

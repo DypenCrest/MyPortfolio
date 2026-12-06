@@ -4,7 +4,7 @@ import { projects } from "../assets/data/projectData";
 const ProjectsPage = () => {
   return (
     <div className="w-full py-12">
-      <div className="project-section flex flex-col sm:flex-row items-center pt-12 px-5 lg:px-24 h-full w-full ">
+      <div className="projects flex flex-col sm:flex-row items-center pt-12 px-5 lg:px-24 h-full w-full ">
         <div className="flex flex-col items-center sm:items-start sm:justify-evenly w-full h-full gap-8 ">
           <h2 className="text-4xl md:text-5xl text-orange-500">ALL PROJECTS</h2>
           <div className="flex flex-col flex-wrap sm:flex-row gap-12 md:gap-4">

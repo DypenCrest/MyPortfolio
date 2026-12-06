@@ -1,5 +1,6 @@
 import { Outlet } from "react-router";
 import Navbar from "../components/Navbar.jsx";
+import Contact from "../components/Contact.jsx";
 
 const Layout = () => {
   return (
@@ -11,7 +12,9 @@ const Layout = () => {
       <main>
         <Outlet />
       </main>
-      <footer></footer>
+      <footer id="footer">
+        <Contact />
+      </footer>
     </>
   );
 };

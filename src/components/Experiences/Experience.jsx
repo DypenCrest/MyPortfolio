@@ -23,9 +23,12 @@ const Experience = () => {
               <span
                 className={`text-sm   ${index === 0 ? "text-orange-400" : "text-zinc-500"}  font-semibold`}
               >
-                {item.endYear} 
+                {item.endYear}
               </span>
-<span className="text-zinc-500 text-sm mt-1 block md:hidden"> - </span>
+              <span className="text-zinc-500 text-sm mt-1 block md:hidden">
+                {" "}
+                -{" "}
+              </span>
               {item.startYear && (
                 <p className="text-zinc-500 text-sm mt-1"> {item.startYear}</p>
               )}
