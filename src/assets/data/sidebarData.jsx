@@ -28,6 +28,6 @@ export const sidebarItems = [
   {
     title: "Contact",
     section: () =>
-      document.getElementById("foot").scrollIntoView({ behavior: "smooth" }),
+      document.getElementById("footer").scrollIntoView({ behavior: "smooth" }),
   },
 ];
