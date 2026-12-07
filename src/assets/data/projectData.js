@@ -3,12 +3,13 @@ import img2 from "../images/projects/gameFinder.png";
 import img3 from "../images/projects/nepalHome.png";
 import img4 from "../images/projects/ecom.png";
 import img5 from "../images/projects/nike.png";
+import img6 from "../images/projects/trixel.png";
 
 export const projects = [
   {
     title: "Trixel Energy Drink",
-    desc: "A Energy drink landing page with a simple design and smooth animations using Figma.",
-    img: img1,
+    desc: "A Energy drink landing page with a simple design and smooth animations using .",
+    img: img6,
     git: "https://www.figma.com/design/tpkwqnUEj3ua0ppS3JKP2q/Untitled?node-id=0-1&p=f&t=ULCF4lvOvqdL9OjU-0",
     demo: "https://www.figma.com/proto/tpkwqnUEj3ua0ppS3JKP2q/Untitled?node-id=1-2727&p=f&t=ULCF4lvOvqdL9OjU-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2727",
   },
